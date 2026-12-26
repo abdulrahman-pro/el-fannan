@@ -131,6 +131,10 @@ function renderLogin(mode = 'login') {
 function renderOnboard() {
   app.innerHTML = `
   <div class="auth">
+    <div class="row between" style="margin-bottom:8px">
+      <span class="small muted">${esc(S.user ? S.user.email : '')}</span>
+      <button class="btn-sm btn-ghost" data-act="logout">خروج</button>
+    </div>
     <div class="card">
       <h2>خطوة أخيرة: اعمل محلك</h2>
       <p class="muted small">المحل بيعزل بياناتك لوحده في قاعدة البيانات — مفيش محل تاني هيشوف حاجة.</p>
